@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BREW &amp; BLOOM — Every Sip Tells a Story | Specialty Coffee</title>
+    <meta
+      name="description"
+      content="BREW &amp; BLOOM is a specialty coffee brand offering freshly roasted single-origin beans, handcrafted espresso beverages, signature pour-overs, and a cozy café sanctuary."
+    />
+    <meta name="theme-color" content="#2B1812" />
+    <meta name="robots" content="index, follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BREW &amp; BLOOM — Every Sip Tells a Story." />
+    <meta
+      property="og:description"
+      content="Crafted with passion. Brewed for your moments. Explore handcrafted espresso, single-origin beans, and slow pour-over rituals."
+    />
+    <meta property="og:image" content="./images/hero-coffee.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preload" as="image" href="./images/hero-coffee.jpg" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/animations.css" />
+    <link rel="stylesheet" href="./src/styles/layout.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+
+    <!-- Structured Data (Demo Placeholder Address) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "BREW & BLOOM",
+        "slogan": "Every Sip Tells a Story.",
+        "priceRange": "₹₹",
+        "servesCuisine": "Specialty Coffee",
+        "openingHours": "Mo-Su 07:30-22:30",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Roastery Lane, Heritage Quarter (Sample Location)",
+          "addressLocality": "Mumbai",
+          "addressRegion": "MH",
+          "addressCountry": "IN"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <!-- Smooth Section Transition Curtain -->
+    <div id="pageTransition" class="page-transition" aria-hidden="true">
+      <span class="page-transition__brand">Brew &amp; Bloom</span>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="siteHeader" class="site-header">
+      <div class="container site-header__inner">
+        <a href="#home" class="brand-mark" aria-label="BREW &amp; BLOOM Home">
+          <svg class="brand-mark__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="18" fill="#2B1812" stroke="#B87945" stroke-width="2" />
+            <ellipse cx="32" cy="33" rx="15" ry="20" transform="rotate(-18 32 33)" fill="#B87945" />
+            <path d="M27 15C25 24 31 28 33 34C35 40 31 46 37 51" stroke="#2B1812" stroke-width="3.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-mark__word">
+            <span class="brand-mark__name">BREW &amp; BLOOM</span>
+            <span class="brand-mark__tag">Specialty Coffee</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <a href="#home">Home</a>
+          <a href="#story">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#collection">Collection</a>
+          <a href="#experience">Experience</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" data-action="open-wish" aria-label="Open wishlist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z" />
+            </svg>
+            <span id="wishBadge" class="badge-count" hidden>0</span>
+          </button>
+
+          <button type="button" class="icon-btn" data-action="open-cart" aria-label="Open shopping bag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span id="cartBadge" class="badge-count" hidden>0</span>
+          </button>
+
+          <button type="button" class="icon-btn nav-toggle" data-action="open-mobile-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <aside id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+      <div class="mobile-nav__top">
+        <span class="brand-mark__name">BREW &amp; BLOOM</span>
+        <button type="button" class="icon-btn" data-action="close-overlay" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav__links">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#menu">Coffee Menu</a>
+        <a href="#collection">Signature Collection</a>
+        <a href="#experience">Coffee Experience</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <div class="mobile-nav__meta">
+        <span>Daily · 7:30 AM – 10:30 PM</span>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </aside>
+
+    <main id="mainContent">
+      <!-- ==================== HERO ==================== -->
+      <section id="home" class="hero" aria-label="Hero">
+        <div class="hero__media">
+          <img
+            src="./images/hero-coffee.jpg"
+            alt="Freshly brewed espresso with golden crema and suspended coffee splash droplets on dark walnut wood"
+            class="hero__img"
+            fetchpriority="high"
+          />
+          <div class="hero__scrim" aria-hidden="true"></div>
+        </div>
+
+        <!-- Floating Coffee Beans Depth Layer -->
+        <div class="floating-beans" aria-hidden="true">
+          <svg class="bean-node" style="top:16%;left:7%;--size:34px;--opacity:0.32;--dur:15s;--rot:-25deg;" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="32" rx="19" ry="25" fill="#B87945" />
+            <path d="M28 8C24 22 36 30 32 42C30 48 34 53 36 56" stroke="#2B1812" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+          <svg class="bean-node bean-node--blur" style="top:72%;left:14%;--size:26px;--opacity:0.22;--dur:18s;--delay:-3s;--rot:42deg;" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="32" rx="19" ry="25" fill="#A65E36" />
+            <path d="M28 8C24 22 36 30 32 42C30 48 34 53 36 56" stroke="#1D0F0B" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+          <svg class="bean-node" style="top:22%;left:48%;--size:28px;--opacity:0.25;--dur:13s;--delay:-5s;--rot:18deg;" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="32" rx="19" ry="25" fill="#D6B995" />
+            <path d="M28 8C24 22 36 30 32 42C30 48 34 53 36 56" stroke="#2B1812" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+          <svg class="bean-node bean-node--blur" style="top:14%;right:12%;--size:40px;--opacity:0.28;--dur:16s;--delay:-2s;--rot:-40deg;" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="32" rx="19" ry="25" fill="#B87945" />
+            <path d="M28 8C24 22 36 30 32 42C30 48 34 53 36 56" stroke="#1D0F0B" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+          <svg class="bean-node" style="bottom:18%;right:8%;--size:32px;--opacity:0.26;--dur:17s;--delay:-7s;--rot:65deg;" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="32" rx="19" ry="25" fill="#A65E36" />
+            <path d="M28 8C24 22 36 30 32 42C30 48 34 53 36 56" stroke="#1D0F0B" stroke-width="4" fill="none" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Coffee Splash Animation Layer -->
+        <div class="hero-splash" aria-hidden="true">
+          <div class="splash-ring"></div>
+          <div class="splash-ring splash-ring--2"></div>
+          <svg class="hero-splash__svg" viewBox="0 0 600 420" fill="none">
+            <path d="M285 270C295 215 335 162 396 146C355 178 338 220 342 268" stroke="url(#splashGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.65" />
+            <path d="M398 258C430 202 478 175 524 176C486 196 458 224 442 262" stroke="url(#splashGrad)" stroke-width="2" stroke-linecap="round" opacity="0.55" />
+            <circle class="splash-drop" cx="378" cy="126" r="6" fill="#CF9563" fill-opacity="0.7" />
+            <circle class="splash-drop splash-drop--2" cx="428" cy="154" r="4.5" fill="#F5EBDD" fill-opacity="0.55" />
+            <circle class="splash-drop splash-drop--3" cx="332" cy="148" r="3.5" fill="#B87945" fill-opacity="0.75" />
+            <circle class="splash-drop splash-drop--4" cx="478" cy="138" r="5" fill="#A65E36" fill-opacity="0.65" />
+            <defs>
+              <linearGradient id="splashGrad" x1="285" y1="270" x2="520" y2="146" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#B87945" stop-opacity="0.1" />
+                <stop offset="0.6" stop-color="#CF9563" stop-opacity="0.85" />
+                <stop offset="1" stop-color="#F5EBDD" stop-opacity="0.4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- Animated Rising Steam Over Cup -->
+        <div class="steam-stage steam-hero" aria-hidden="true">
+          <span class="steam-wisp steam-wisp--1"></span>
+          <span class="steam-wisp steam-wisp--2"></span>
+          <span class="steam-wisp steam-wisp--3"></span>
+          <span class="steam-wisp steam-wisp--4"></span>
+        </div>
+
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <span class="eyebrow hero-fade">BREW &amp; BLOOM · Every Sip Tells a Story</span>
+
+            <h1 class="hero__title">
+              <span class="liquid-line"><span>WAKE UP TO</span></span>
+              <span class="liquid-line"><span><em>SOMETHING</em></span></span>
+              <span class="liquid-line"><span>BEAUTIFUL.</span></span>
+            </h1>
+
+            <p class="hero__subtitle hero-fade">
+              Crafted with passion. Brewed for your moments. Small-batch Indian single-origin beans roasted to warm copper perfection and poured with care.
+            </p>
+
+            <div class="hero__actions hero-fade">
+              <a href="#menu" class="btn btn--primary">Explore Our Menu</a>
+              <a href="#story" class="btn btn--secondary">Discover Our Story</a>
+            </div>
+
+            <div class="hero__stats hero-fade">
+              <div class="hero__stat">
+                <strong>100%</strong>
+                <span>Single-Origin Arabica</span>
+              </div>
+              <div class="hero__stat">
+                <strong>48 hrs</strong>
+                <span>Fresh Roast Window</span>
+              </div>
+              <div class="hero__stat">
+                <strong>4.9 ★</strong>
+                <span>Guest Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="scroll-cue__line"></span>
+        </div>
+      </section>
+
+      <!-- ==================== ANIMATED MARQUEE ==================== -->
+      <div class="marquee" aria-label="Brand philosophy marquee">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span class="marquee__text">Freshly Brewed</span>
+            <span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__text">Perfectly Crafted</span>
+            <span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__text">Made With Love</span>
+            <span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__text">Every Sip Tells a Story</span>
+            <span class="marquee__dot" aria-hidden="true"></span>
+          </div>
+          <div class="marquee__group" aria-hidden="true">
+            <span class="marquee__text">Freshly Brewed</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Perfectly Crafted</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Made With Love</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Every Sip Tells a Story</span>
+            <span class="marquee__dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== OUR STORY ==================== -->
+      <section id="story" class="section-light section-pad">
+        <div class="container story-grid">
+          <div class="story-media reveal-up">
+            <div class="story-media__frame">
+              <img
+                src="./images/story-roast.jpg"
+                alt="Artisan barista hands gently pouring hot water over freshly ground coffee beans"
+                data-parallax="-7"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+            </div>
+            <div class="story-media__badge">
+              <strong>Est. 2021</strong>
+              <span>Small-Batch Heritage Roastery</span>
+            </div>
+          </div>
+
+          <div class="story-copy">
+            <span class="eyebrow reveal-up">Our Story</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>Born from Slow</span></span>
+              <span class="liquid-line"><span>Mornings &amp; Shared</span></span>
+              <span class="liquid-line"><span>Conversations.</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              BREW &amp; BLOOM began with a simple conviction: great coffee is never rushed. We partner directly with shade-grown estates across Chikmagalur, Coorg, and Ratnagiri to roast tiny, aromatic batches that turn everyday pauses into lasting memories.
+            </p>
+            <p class="reveal-up" style="color: var(--text-on-light-muted);">
+              Inside every cup lives the warmth of human craft — farmers who nurture high-altitude cherries, roasters who listen for the exact caramel crack, and baristas who welcome neighbors like old friends.
+            </p>
+            <div class="story-pillars stagger-group">
+              <div class="story-pillar stagger-item">
+                <h3>Direct Trade</h3>
+                <p>Fair, transparent partnerships with Indian estate growers.</p>
+              </div>
+              <div class="story-pillar stagger-item">
+                <h3>Artisan Roasting</h3>
+                <p>Micro-batched weekly for peak aromatics and golden crema.</p>
+              </div>
+              <div class="story-pillar stagger-item">
+                <h3>Warm Community</h3>
+                <p>Designed to slow down time and bring people together.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== OUR COFFEE MENU ==================== -->
+      <section id="menu" class="section-darker section-pad" style="position:relative;">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div class="section-header__copy">
+              <span class="eyebrow reveal-up">Our Coffee Menu</span>
+              <h2 class="heading-xl">
+                <span class="liquid-line"><span>Handcrafted</span></span>
+                <span class="liquid-line"><span>Espresso &amp; Cold Brews</span></span>
+              </h2>
+            </div>
+            <p class="lead reveal-up" style="max-width:410px;">
+              Sample menu prices in INR. Click any cup to inspect origin notes, choose your pour size, or save favorites for this session.
+            </p>
+          </div>
+
+          <div class="menu-controls reveal-up">
+            <div class="menu-filters" role="group" aria-label="Filter coffee menu by category">
+              <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true">All Coffees</button>
+              <button type="button" class="filter-pill" data-category="espresso" aria-pressed="false">Hot Espresso</button>
+              <button type="button" class="filter-pill" data-category="milk" aria-pressed="false">Milk Classics</button>
+              <button type="button" class="filter-pill" data-category="iced" aria-pressed="false">Iced &amp; Cold</button>
+              <button type="button" class="filter-pill" data-category="signature" aria-pressed="false">Signature</button>
+            </div>
+
+            <div class="menu-search">
+              <svg class="menu-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.2" y2="16.2" />
+              </svg>
+              <label for="menuSearch" class="sr-only">Search coffee menu</label>
+              <input
+                id="menuSearch"
+                type="search"
+                class="menu-search__input"
+                placeholder="Search espresso, caramel, iced…"
+                autocomplete="off"
+              />
+              <button type="button" id="searchClear" class="menu-search__clear" aria-label="Clear search" hidden>×</button>
+            </div>
+          </div>
+
+          <div id="menuGrid" class="menu-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Secondary Caramel Marquee Accent -->
+      <div class="marquee marquee--caramel" aria-hidden="true">
+        <div class="marquee__track" style="animation-direction: reverse; animation-duration: 32s;">
+          <div class="marquee__group">
+            <span class="marquee__text">Single-Origin Arabica</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Roasted In Small Batches</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Sustainable Packaging</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Copper Kettle Pour-Over</span>
+            <span class="marquee__dot"></span>
+          </div>
+          <div class="marquee__group">
+            <span class="marquee__text">Single-Origin Arabica</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Roasted In Small Batches</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Sustainable Packaging</span>
+            <span class="marquee__dot"></span>
+            <span class="marquee__text">Copper Kettle Pour-Over</span>
+            <span class="marquee__dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== SIGNATURE COLLECTION ==================== -->
+      <section id="collection" class="section-light-alt section-pad">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow reveal-up">Our Signature Collection</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>Bring the Roastery</span></span>
+              <span class="liquid-line"><span>Home With You.</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              Whole beans, custom-milled blends, and compostable collector tins roasted to order for your morning ritual.
+            </p>
+          </div>
+
+          <div class="collection-showcase">
+            <article class="collection-feature reveal-up">
+              <img
+                src="./images/collection-beans.jpg"
+                alt="Curated espresso bar and coffee blend showcase inside Brew and Bloom"
+                data-parallax="-6"
+                loading="lazy"
+                width="1200"
+                height="900"
+              />
+              <div class="collection-feature__overlay" aria-hidden="true"></div>
+              <div class="collection-feature__body">
+                <span class="eyebrow">Limited Micro-Lot</span>
+                <h3 class="heading-lg">The Roaster’s Reserve Edit</h3>
+                <p style="color:rgba(245,235,221,0.84);font-size:0.95rem;">
+                  Hand-selected seasonal harvests sealed in nitrogen-flushed biodegradable pouches with tasting cards inside every box.
+                </p>
+                <div style="padding-top:0.5rem;">
+                  <button type="button" class="btn btn--primary btn--sm" data-action="open-product" data-id="bean-copper-house">
+                    Explore Collector Trio · ₹1,290
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <div id="collectionList" class="collection-list stagger-group"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WHY CHOOSE US ==================== -->
+      <section id="why-us" class="section-dark section-pad">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <span class="eyebrow reveal-up">Why Choose Us</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>Crafted With Uncompromising</span></span>
+              <span class="liquid-line"><span>Attention to Detail</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              Four promises behind every aromatic cup poured across our counter.
+            </p>
+          </div>
+
+          <div class="pillars-grid stagger-group">
+            <article class="pillar-card stagger-item">
+              <span class="pillar-card__num">01</span>
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2c2.5 3.5 4 6.5 4 10a4 4 0 1 1-8 0c0-3.5 1.5-6.5 4-10z" />
+                  <path d="M12 18v4" />
+                </svg>
+              </div>
+              <h3>Freshly Roasted Beans</h3>
+              <p>Small-batch drum roasting every week locks in bright floral notes, deep cocoa sweetness, and velvety crema.</p>
+            </article>
+
+            <article class="pillar-card stagger-item">
+              <span class="pillar-card__num">02</span>
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </div>
+              <h3>Premium Quality</h3>
+              <p>Specialty-grade 100% Arabica cherries scored 85+ and hand-sorted from high-altitude shade-grown estates.</p>
+            </article>
+
+            <article class="pillar-card stagger-item">
+              <span class="pillar-card__num">03</span>
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                  <line x1="6" y1="1" x2="6" y2="4" />
+                  <line x1="10" y1="1" x2="10" y2="4" />
+                  <line x1="14" y1="1" x2="14" y2="4" />
+                </svg>
+              </div>
+              <h3>Handcrafted Coffee</h3>
+              <p>Every shot is dialed in by weight, time, and water mineral balance by trained sensory baristas.</p>
+            </article>
+
+            <article class="pillar-card stagger-item">
+              <span class="pillar-card__num">04</span>
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </div>
+              <h3>Sustainable Packaging</h3>
+              <p>Plastic-free compostable bags, reusable copper tins, and plant-based inks that tread lightly on the earth.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== COFFEE EXPERIENCE ==================== -->
+      <section id="experience" class="section-light section-pad">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow reveal-up">Coffee Experience</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>The Ritual of</span></span>
+              <span class="liquid-line"><span>Slow Extraction</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              From freshly ground fragrance to the first amber bloom in glass, witness the precision behind every pour.
+            </p>
+          </div>
+
+          <div class="experience-grid">
+            <div class="experience-steps stagger-group">
+              <article class="exp-step stagger-item">
+                <div class="exp-step__index">01</div>
+                <div>
+                  <h3>Precision Grinding</h3>
+                  <p>Burr-milled seconds before brewing to preserve volatile floral and roasted nut aromatics.</p>
+                </div>
+              </article>
+              <article class="exp-step stagger-item">
+                <div class="exp-step__index">02</div>
+                <div>
+                  <h3>The Aromatic Bloom</h3>
+                  <p>A gentle 35-second pre-infusion at 93°C releases trapped carbon dioxide and wakes up the grounds.</p>
+                </div>
+              </article>
+              <article class="exp-step stagger-item">
+                <div class="exp-step__index">03</div>
+                <div>
+                  <h3>Copper-Kettle Spiral Pour</h3>
+                  <p>Steady laminar flow extracts sweet caramel clarity without bitterness or astringency.</p>
+                </div>
+              </article>
+              <article class="exp-step stagger-item">
+                <div class="exp-step__index">04</div>
+                <div>
+                  <h3>Warm Ceramic Service</h3>
+                  <p>Poured into preheated stoneware with a tasting note card so you savor every subtle layer.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="experience-visual reveal-up">
+              <div class="experience-visual__frame">
+                <img
+                  src="./images/experience-pourover.jpg"
+                  alt="Hammered copper gooseneck kettle pouring hot water over blooming ceramic V60 pour-over coffee"
+                  data-parallax="-8"
+                  loading="lazy"
+                  width="1280"
+                  height="960"
+                />
+                <div class="steam-stage steam-mini" aria-hidden="true" style="top:18%;left:48%;">
+                  <span class="steam-wisp steam-wisp--1"></span>
+                  <span class="steam-wisp steam-wisp--2"></span>
+                </div>
+                <div class="experience-visual__caption">
+                  <div>
+                    <strong>V60 Copper Pour</strong>
+                    <div style="opacity:0.78;">Single-Estate Ratnagiri Micro-Lot</div>
+                  </div>
+                  <div style="text-align:right;">
+                    <strong style="color:var(--cream);">93°C · 2:50</strong>
+                    <div style="opacity:0.78;">Brew Ratio 1:15</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CUSTOMER REVIEWS ==================== -->
+      <section id="reviews" class="section-darker section-pad">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <span class="eyebrow reveal-up">Customer Reviews</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>Stories Shared</span></span>
+              <span class="liquid-line"><span>Over Warm Cups</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              Illustrative guest testimonials celebrating the atmosphere, aroma, and craft of BREW &amp; BLOOM.
+            </p>
+          </div>
+          <div id="reviewsGrid" class="reviews-grid stagger-group"></div>
+        </div>
+      </section>
+
+      <!-- ==================== GALLERY ==================== -->
+      <section id="gallery" class="section-light-alt section-pad">
+        <div class="container">
+          <div class="section-header section-header--split">
+            <div class="section-header__copy">
+              <span class="eyebrow reveal-up">Visual Gallery</span>
+              <h2 class="heading-xl">
+                <span class="liquid-line"><span>Inside Our</span></span>
+                <span class="liquid-line"><span>Café Sanctuary</span></span>
+              </h2>
+            </div>
+            <p class="lead reveal-up" style="max-width:390px;">
+              Select any photograph to view it full-screen in our editorial lightbox.
+            </p>
+          </div>
+          <div id="galleryGrid" class="gallery-grid stagger-group"></div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT & NEWSLETTER ==================== -->
+      <section id="contact" class="section-dark section-pad">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow reveal-up">Contact Us</span>
+            <h2 class="heading-xl">
+              <span class="liquid-line"><span>Visit Us or</span></span>
+              <span class="liquid-line"><span>Say Hello.</span></span>
+            </h2>
+            <p class="lead reveal-up">
+              Planning a private coffee cupping, wholesale bean inquiry, or simply craving your next favorite café table? Drop us a note below.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal-up">
+              <div class="contact-cards">
+                <div class="contact-card">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                      <circle cx="12" cy="12" r="9" />
+                      <polyline points="12 7 12 12 15 14" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3>Opening Hours</h3>
+                    <p>Monday – Friday: 7:30 AM – 10:00 PM<br />Saturday – Sunday: 8:00 AM – 11:00 PM</p>
+                  </div>
+                </div>
+
+                <div class="contact-card">
+                  <div class="contact-card__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                      <path d="M4 4h16v16H4z" opacity="0" />
+                      <path d="M4 6h16v12H4z" />
+                      <polyline points="4 6 12 13 20 6" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3>Email &amp; Concierge (Placeholder)</h3>
+                    <p>hello@brewandbloom.example<br />+91 (000) 000-0000 (Sample)</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="location-placeholder">
+                <div>
+                  <strong>Flagship Roastery · Location Placeholder</strong>
+                  <span>Roastery Lane, Heritage Quarter, Mumbai, India — Replace with your verified café address. No geolocation permission is ever requested.</span>
+                </div>
+                <span aria-hidden="true" style="font-size:1.5rem;color:var(--caramel-light);">☕</span>
+              </div>
+
+              <div class="privacy-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                <span>
+                  <strong>Privacy-First Demo:</strong> Forms validate strictly inside your browser. No personal data is sent to servers, shared with third parties, or saved in <code>localStorage</code>. Read our
+                  <a href="./privacy.html">Privacy Policy</a>.
+                </span>
+              </div>
+            </div>
+
+            <div class="form-panel reveal-up">
+              <form id="contactForm" class="form-grid" novalidate>
+                <div class="form-grid form-grid--2">
+                  <div class="field">
+                    <label for="contactName">Full Name</label>
+                    <input id="contactName" name="name" type="text" placeholder="Your name" required autocomplete="off" />
+                    <span id="contactNameError" class="field__error" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="contactEmail">Email Address</label>
+                    <input id="contactEmail" name="email" type="email" placeholder="you@example.com" required autocomplete="off" />
+                    <span id="contactEmailError" class="field__error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contactTopic">Topic</label>
+                  <select id="contactTopic" name="topic">
+                    <option value="Café Visit & Table">Café Visit &amp; Table</option>
+                    <option value="Bean Wholesale Inquiry">Bean Wholesale Inquiry</option>
+                    <option value="Private Coffee Tasting">Private Coffee Tasting</option>
+                    <option value="General Feedback">General Feedback</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="contactMessage">Message</label>
+                  <textarea id="contactMessage" name="message" placeholder="Tell us how we can brew something special for you…" required></textarea>
+                  <span id="contactMessageError" class="field__error" role="alert"></span>
+                </div>
+
+                <div id="contactStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+
+                <button type="submit" class="btn btn--primary btn--full">Send Message (Demo Validation)</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Newsletter Box -->
+          <div class="newsletter-box reveal-up" style="margin-top: clamp(3rem, 6vw, 5rem);">
+            <div>
+              <span class="eyebrow">Roastery Notes</span>
+              <h3 class="heading-lg" style="margin-top:0.5rem;">Fresh Drops &amp; Brewing Guides.</h3>
+              <p style="color:rgba(245,235,221,0.82);margin-top:0.5rem;font-size:0.95rem;">
+                Preview our newsletter interface — transparent demo only, zero email collection or marketing trackers.
+              </p>
+            </div>
+            <form id="newsletterForm" class="newsletter-form" novalidate>
+              <div class="newsletter-form__row">
+                <label for="newsletterEmail" class="sr-only">Email address for newsletter demo</label>
+                <input
+                  id="newsletterEmail"
+                  type="email"
+                  class="newsletter-form__input"
+                  placeholder="Enter email for demo preview…"
+                  autocomplete="off"
+                  required
+                />
+                <button type="submit" class="btn btn--primary">Subscribe</button>
+              </div>
+              <div id="newsletterStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="brand-mark" aria-label="Back to top">
+              <svg class="brand-mark__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect width="64" height="64" rx="18" fill="#2B1812" stroke="#B87945" stroke-width="2" />
+                <ellipse cx="32" cy="33" rx="15" ry="20" transform="rotate(-18 32 33)" fill="#B87945" />
+                <path d="M27 15C25 24 31 28 33 34C35 40 31 46 37 51" stroke="#2B1812" stroke-width="3.2" stroke-linecap="round" />
+              </svg>
+              <span class="brand-mark__word">
+                <span class="brand-mark__name">BREW &amp; BLOOM</span>
+                <span class="brand-mark__tag">Every Sip Tells a Story</span>
+              </span>
+            </a>
+            <p>
+              Small-batch Indian specialty coffee roasted with patience, poured with craft, and shared in a warm copper-and-walnut sanctuary.
+            </p>
+            <div class="social-links" aria-label="Social media links">
+              <a href="#contact" class="social-link" aria-label="Instagram (placeholder link)">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#contact" class="social-link" aria-label="X / Twitter (placeholder link)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+              </a>
+              <a href="#contact" class="social-link" aria-label="YouTube (placeholder link)">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#menu">Coffee Menu</a></li>
+              <li><a href="#collection">Signature Collection</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Experience</h3>
+            <ul>
+              <li><a href="#why-us">Why Choose Us</a></li>
+              <li><a href="#experience">Brewing Ritual</a></li>
+              <li><a href="#reviews">Guest Reviews</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Privacy &amp; Info</h3>
+            <ul>
+              <li><button type="button" data-action="open-privacy" style="text-align:left;color:inherit;">Privacy Summary</button></li>
+              <li><a href="./privacy.html">Full Privacy Policy</a></li>
+              <li><a href="#contact">Contact &amp; Hours</a></li>
+              <li style="color:var(--beige);font-size:0.82rem;">Zero tracking · Zero ads · HTTPS-ready</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 BREW &amp; BLOOM. Presentation demo — sample pricing &amp; placeholder contact details.</span>
+          <div class="footer-bottom__links">
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="#home">Back to Top ↑</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== MODALS ==================== -->
+    <!-- Product Details Modal -->
+    <div id="productModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-action="close-overlay" aria-label="Close product details">×</button>
+        <div class="product-modal__grid">
+          <div class="product-modal__media">
+            <img id="modalImg" src="./images/menu-espresso.jpg" alt="" />
+          </div>
+          <div class="product-modal__body">
+            <div>
+              <span id="modalBadge" class="eyebrow">House Classic</span>
+              <h2 id="modalTitle" class="heading-lg" style="margin-top:0.4rem;">Coffee Name</h2>
+            </div>
+            <p id="modalDesc" style="color:var(--text-on-dark-muted);font-size:0.95rem;"></p>
+            <div id="modalNotes" class="coffee-card__notes"></div>
+            <div class="spec-grid">
+              <div class="spec-item"><span>Origin</span><strong id="modalOrigin"></strong></div>
+              <div class="spec-item"><span>Brew Method</span><strong id="modalBrew"></strong></div>
+              <div class="spec-item"><span>Roast Profile</span><strong id="modalRoast"></strong></div>
+              <div class="spec-item"><span>Serve</span><strong id="modalServe"></strong></div>
+            </div>
+            <div>
+              <span style="display:block;font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--beige);margin-bottom:0.5rem;">Choose Pour Size / Option</span>
+              <div id="modalSizes" class="size-selector"></div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:0.5rem;border-top:1px solid var(--border-dark);">
+              <div>
+                <span style="display:block;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--beige);">Sample Price</span>
+                <strong id="modalPrice" style="font-family:var(--font-serif);font-size:1.7rem;color:var(--caramel-light);">₹0</strong>
+              </div>
+              <button type="button" id="modalAddBtn" class="btn btn--primary">Add to Bag</button>
+            </div>
+            <button type="button" id="modalWishBtn" class="btn btn--secondary btn--sm btn--full" aria-pressed="false">
+              ♡ Save to Wishlist
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" data-action="close-overlay" aria-label="Close gallery image">×</button>
+        <figure class="lightbox-figure">
+          <img id="lightboxImg" src="./images/gallery-cafe.jpg" alt="" />
+          <figcaption>
+            <div>
+              <span id="lightboxTag" class="eyebrow"></span>
+              <h3 id="lightboxTitle" class="heading-md" style="margin-top:0.25rem;color:var(--cream);"></h3>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm" data-action="close-overlay">Close</button>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Quick Privacy Policy Modal -->
+    <div id="privacyModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog--narrow">
+        <button type="button" class="modal-close" data-action="close-overlay" aria-label="Close privacy policy">×</button>
+        <div class="policy-prose">
+          <span class="eyebrow">Transparency &amp; Trust</span>
+          <h2 id="privacyModalTitle" class="heading-lg">Privacy Policy Summary</h2>
+          <p>
+            BREW &amp; BLOOM is designed with privacy-by-design principles. We never sell data, load hidden analytics, display advertisements, or request sensitive device permissions.
+          </p>
+          <ul>
+            <li><strong>No Personal Data Stored:</strong> Names, emails, and contact messages are never written to <code>localStorage</code>, cookies, or any remote database.</li>
+            <li><strong>Anonymous Session Bag Only:</strong> Your demo cart and wishlist store only non-personal item IDs and quantities in temporary <code>sessionStorage</code>, cleared when you close the tab.</li>
+            <li><strong>Zero Permissions:</strong> We never ask for location, camera, or microphone access.</li>
+            <li><strong>Zero Third-Party Trackers:</strong> All imagery, fonts, and scripts run strictly from first-party origin with strict Content Security Policy headers.</li>
+          </ul>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;padding-top:0.5rem;">
+            <a href="./privacy.html" class="btn btn--primary btn--sm">Read Full Privacy Policy</a>
+            <button type="button" class="btn btn--secondary btn--sm" data-action="close-overlay">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== DRAWERS ==================== -->
+    <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+    <!-- Demo Shopping Cart Drawer -->
+    <aside id="cartDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle" aria-hidden="true">
+      <div class="drawer__header">
+        <h2 id="cartDrawerTitle">Your Demo Bag</h2>
+        <button type="button" class="icon-btn" data-action="close-overlay" aria-label="Close shopping bag">×</button>
+      </div>
+      <div id="cartBody" class="drawer__body"></div>
+      <div id="cartFooter" class="drawer__footer" hidden>
+        <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">₹0</span></div>
+        <div class="summary-row"><span>Est. GST (5%)</span><span id="cartGst">₹0</span></div>
+        <div class="summary-row summary-row--total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+        <p style="font-size:0.76rem;color:var(--beige);line-height:1.4;">
+          Demo checkout only — no real payment, address, or personal details are collected.
+        </p>
+        <button type="button" class="btn btn--primary btn--full" data-action="checkout-demo">Complete Demo Order</button>
+        <button type="button" class="btn btn--secondary btn--sm btn--full" data-action="clear-cart">Clear Bag</button>
+      </div>
+    </aside>
+
+    <!-- Demo Wishlist Drawer -->
+    <aside id="wishDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="wishDrawerTitle" aria-hidden="true">
+      <div class="drawer__header">
+        <h2 id="wishDrawerTitle">Saved Wishlist</h2>
+        <button type="button" class="icon-btn" data-action="close-overlay" aria-label="Close wishlist">×</button>
+      </div>
+      <div id="wishBody" class="drawer__body"></div>
+    </aside>
+
+    <!-- Toast Notifications -->
+    <div id="toastStack" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Animated Scroll-to-Top Button -->
+    <button id="scrollTopBtn" type="button" class="scroll-top" aria-label="Scroll back to top">
+      <svg class="scroll-top__ring" viewBox="0 0 52 52" aria-hidden="true">
+        <circle class="scroll-top__track" cx="26" cy="26" r="23" />
+        <circle class="scroll-top__progress" cx="26" cy="26" r="23" />
+      </svg>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>

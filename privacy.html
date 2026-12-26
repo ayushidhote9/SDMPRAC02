@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — BREW &amp; BLOOM</title>
+    <meta
+      name="description"
+      content="Read the transparent, privacy-first policy for BREW &amp; BLOOM: zero hidden trackers, zero ads, and no personal data stored in browser storage."
+    />
+    <meta name="theme-color" content="#2B1812" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'self'; base-uri 'self';"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/layout.css" />
+    <link rel="stylesheet" href="./src/styles/components.css" />
+  </head>
+  <body class="section-darker">
+    <a class="skip-link" href="#policyMain">Skip to privacy policy</a>
+
+    <header class="site-header is-scrolled">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand-mark" aria-label="Return to BREW &amp; BLOOM Home">
+          <svg class="brand-mark__icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="18" fill="#2B1812" stroke="#B87945" stroke-width="2" />
+            <ellipse cx="32" cy="33" rx="15" ry="20" transform="rotate(-18 32 33)" fill="#B87945" />
+            <path d="M27 15C25 24 31 28 33 34C35 40 31 46 37 51" stroke="#2B1812" stroke-width="3.2" stroke-linecap="round" />
+          </svg>
+          <span class="brand-mark__word">
+            <span class="brand-mark__name">BREW &amp; BLOOM</span>
+            <span class="brand-mark__tag">Privacy Policy</span>
+          </span>
+        </a>
+        <a href="./index.html" class="btn btn--secondary btn--sm">← Back to Café</a>
+      </div>
+    </header>
+
+    <main id="policyMain" class="container" style="padding-top: calc(var(--header-h) + 3.5rem); padding-bottom: 5rem; max-width: 820px;">
+      <article class="form-panel policy-prose">
+        <span class="eyebrow">Effective Date: 2026</span>
+        <h1 class="heading-xl" style="color:var(--cream);">Privacy &amp; Security Policy</h1>
+        <p class="lead">
+          BREW &amp; BLOOM is built to demonstrate a modern specialty coffee website while upholding strict respect for visitor privacy and browser security.
+        </p>
+
+        <h2>1. Zero Unnecessary Data Collection</h2>
+        <p>
+          We do not require accounts, passwords, phone numbers, payment information, or location details to browse our menu, gallery, or interactive features.
+        </p>
+
+        <h2>2. Transparent Forms (Client-Side Demo)</h2>
+        <p>
+          Both the <strong>Contact Us</strong> form and the <strong>Newsletter</strong> signup interface operate exclusively inside your browser to demonstrate accessible validation and confirmation messages. When you submit either form:
+        </p>
+        <ul>
+          <li>No data is transmitted over the network or sent to any remote server.</li>
+          <li>No email address or message text is written to <code>localStorage</code>, <code>sessionStorage</code>, or cookies.</li>
+          <li>Inputs are cleared immediately after the demo confirmation displays.</li>
+        </ul>
+
+        <h2>3. Demo Shopping Bag &amp; Wishlist Separation</h2>
+        <p>
+          To keep non-sensitive browsing conveniences strictly separated from personal data, the demo cart and wishlist store only anonymous product identifiers, selected pour sizes, and quantities in temporary <code>sessionStorage</code> under the key <code>brew_bloom_demo_session_v1</code>. This data automatically clears when your browser tab closes and never contains names, emails, addresses, or payment details.
+        </p>
+
+        <h2>4. No Tracking, Analytics, or Third-Party Scripts</h2>
+        <p>
+          This website ships without advertising pixels, behavioral analytics, cross-site trackers, third-party CDN scripts, or external webfont requests. All photographs, styles, and scripts are bundled locally for fast loading and complete origin isolation.
+        </p>
+
+        <h2>5. Device Permissions</h2>
+        <p>
+          We never request access to your device’s geolocation, camera, microphone, or notifications. The deployment configuration enforces a restrictive <code>Permissions-Policy</code> header disabling those APIs explicitly.
+        </p>
+
+        <h2>6. Security &amp; HTTPS</h2>
+        <p>
+          When deployed via Vercel or GitHub Pages, traffic is served over HTTPS with strict Content Security Policy (CSP), <code>X-Content-Type-Options: nosniff</code>, <code>X-Frame-Options: DENY</code>, and <code>Referrer-Policy: strict-origin-when-cross-origin</code> headers. No API keys or private credentials exist anywhere in this codebase.
+        </p>
+
+        <h2>7. Contact</h2>
+        <p>
+          For customization or deployment questions regarding this demonstration site, replace the placeholder email (<code>hello@brewandbloom.example</code>) in your own production deployment with your verified business contact details.
+        </p>
+
+        <div style="padding-top:1rem;">
+          <a href="./index.html" class="btn btn--primary btn--sm">Return to BREW &amp; BLOOM</a>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
